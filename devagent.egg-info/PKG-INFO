@@ -1,0 +1,21 @@
+Metadata-Version: 2.4
+Name: devagent
+Version: 0.1.0
+Summary: Local AI agent for Terraform, Lambda, CI/CD and architecture tasks
+Requires-Python: >=3.9
+Requires-Dist: typer[all]>=0.12
+Requires-Dist: rich>=13.7
+Requires-Dist: llama-index-core>=0.11
+Requires-Dist: llama-index-llms-ollama>=0.3
+Requires-Dist: llama-index-embeddings-ollama>=0.3
+Requires-Dist: llama-index-vector-stores-chroma>=0.2
+Requires-Dist: llama-index-readers-file>=0.2
+Requires-Dist: chromadb>=0.5
+Requires-Dist: detect-secrets>=1.5
+Requires-Dist: structlog>=24.1
+Requires-Dist: pydantic>=2.7
+Requires-Dist: pydantic-settings>=2.3
+Requires-Dist: python-dotenv>=1.0
+Requires-Dist: gitpython>=3.1
+Requires-Dist: jinja2>=3.1
+Requires-Dist: python-hcl2>=4.0
